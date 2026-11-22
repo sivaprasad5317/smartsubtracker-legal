@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Smart Subscription Tracker**
+**SubTick**
 **Effective Date: July 21, 2026**
 **Last Updated: July 21, 2026**
 
@@ -8,7 +8,7 @@
 
 ## 1. Introduction
 
-Welcome to Smart Subscription Tracker ("the App", "we", "our", or "us"). This Privacy Policy explains how we collect, use, store, and protect your information when you use our mobile application available on Android.
+Welcome to SubTick ("the App", "we", "our", or "us"). This Privacy Policy explains how we collect, use, store, and protect your information when you use our mobile application available on Android.
 
 We are committed to protecting your privacy. Please read this policy carefully. By using the App, you agree to the practices described here.
 
@@ -168,7 +168,7 @@ You have the right to lodge a complaint with your local data protection authorit
 
 If you have questions, concerns, or requests regarding this Privacy Policy, please contact us:
 
-**Email:** support@smartsubtracker.app
+**Email:** sivaprasad5317@gmail.com
 **Response time:** We aim to respond within 5 business days.
 
 ---

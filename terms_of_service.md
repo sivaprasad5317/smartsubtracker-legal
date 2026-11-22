@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Smart Subscription Tracker**
+**SubTick**
 **Effective Date: July 21, 2026**
 **Last Updated: July 21, 2026**
 
@@ -8,15 +8,15 @@
 
 ## 1. Acceptance of Terms
 
-By downloading, installing, or using Smart Subscription Tracker ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.
+By downloading, installing, or using SubTick ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.
 
-These Terms constitute a legally binding agreement between you and the developer of Smart Subscription Tracker.
+These Terms constitute a legally binding agreement between you and the developer of SubTick.
 
 ---
 
 ## 2. Description of Service
 
-Smart Subscription Tracker is a personal finance management application that helps you:
+SubTick is a personal finance management application that helps you:
 
 - Track recurring subscription payments
 - Monitor renewal dates and receive reminders
@@ -62,7 +62,7 @@ Premium is available as a monthly or yearly subscription purchased through Googl
 - Unlimited subscription tracking
 - Trial Watchdog
 - Spend Insights
-- Cloud Backup & Sync
+- Backup & Restore
 - Advanced Analytics
 - Export Data
 - Ad-free experience (when ads are introduced to the free tier)
@@ -214,7 +214,7 @@ These Terms, together with our Privacy Policy, constitute the entire agreement b
 
 For questions about these Terms:
 
-**Email:** support@smartsubtracker.app
+**Email:** sivaprasad5317@gmail.com
 **Response time:** We aim to respond within 5 business days.
 
 ---

@@ -1,8 +1,8 @@
 # Privacy Policy
 
 **SubTick**
-**Effective Date: July 21, 2026**
-**Last Updated: July 21, 2026**
+**Effective Date: November 26, 2026**
+**Last Updated: November 26, 2026**
 
 ---
 
@@ -24,15 +24,16 @@ When you use the App, you may provide:
 - **Subscription data** — names, amounts, billing cycles, renewal dates, categories, and notes for subscriptions you track
 - **Currency preferences** — your home currency and display settings
 - **Notification preferences** — reminder timing and notification times you configure
+- **Premium status** — whether you hold Premium. Purchases are handled by Google Play and we never see your payment card details. If we give you free Premium access, we keep a record of it (including its end date) linked to your account
 
 ### 2.2 Information Collected Automatically
 
 When you use the App, we automatically collect:
 
 - **Usage data** — features you use, screens you visit, and actions you take within the App
-- **Device information** — device model, operating system version, and app version
+- **Device information** — device model, operating system version, app version, and app or installation identifiers
 - **Crash reports** — error logs and diagnostic data to help us fix bugs (via Firebase Crashlytics)
-- **Analytics data** — anonymized, aggregated usage patterns (via Firebase Analytics)
+- **Analytics data** — pseudonymous usage events collected through Firebase Analytics, such as signing up, opening the Premium screen, turning reminders on or off, and adding a subscription. When you add a subscription we record only the service name, category, billing cycle and currency. We do **not** include amounts, notes, your email address or your name in analytics events
 
 ### 2.3 Information We Do NOT Collect
 
@@ -43,6 +44,7 @@ We do **not** collect:
 - Precise location data
 - Contacts or call logs
 - Photos or media from your device
+- Your SMS or text messages, or notifications and messages from other apps
 
 ---
 
@@ -52,7 +54,7 @@ We use the information we collect to:
 
 - **Provide the Service** — sync your subscription data across devices via Firebase Firestore
 - **Send notifications** — deliver renewal reminders you have configured
-- **Improve the App** — analyze anonymized usage patterns to improve features
+- **Improve the App** — analyze usage patterns (for example, which services are most commonly tracked) to improve features
 - **Fix bugs** — use crash reports to identify and resolve technical issues
 - **Process purchases** — handle Premium subscription purchases via Google Play Billing
 - **Communicate with you** — respond to support requests you initiate
@@ -67,6 +69,8 @@ Your subscription data is stored in **Google Firebase Firestore**, a cloud datab
 
 Your account is protected by **Firebase Authentication**. You may sign in with email/password or Google Sign-In.
 
+Renewal reminders are scheduled on your device. Backups and exports you create (a Premium feature) are saved wherever you choose and are not sent to us.
+
 ### 4.2 Security Measures
 
 We implement industry-standard security measures including:
@@ -78,7 +82,7 @@ We implement industry-standard security measures including:
 
 ### 4.3 Data Retention
 
-We retain your data for as long as your account is active. If you delete your account, your data is permanently deleted from our servers within 30 days.
+We retain your data for as long as your account is active. If you delete your account from within the App (Settings → Delete Account), your subscription data is removed from our database and your sign-in account is deleted. Any remaining copies in backups are removed within 30 days. Analytics and crash reports are kept by Google for the limited period set in Firebase's retention settings and are not linked to your name or email.
 
 ---
 
@@ -89,7 +93,7 @@ The App uses the following third-party services, each with their own privacy pol
 | Service | Purpose | Privacy Policy |
 |---|---|---|
 | Google Firebase | Authentication, database, crash reporting | https://firebase.google.com/support/privacy |
-| Google Analytics for Firebase | Anonymized usage analytics | https://policies.google.com/privacy |
+| Google Analytics for Firebase | Usage analytics (pseudonymous) | https://policies.google.com/privacy |
 | Firebase Crashlytics | Crash reporting | https://firebase.google.com/support/privacy |
 | Google Play Billing | Premium subscription payments | https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice |
 
@@ -116,7 +120,7 @@ Depending on your location, you may have the following rights:
 - **Correction** — update or correct inaccurate data
 - **Deletion** — delete your account and all associated data from within the App (Settings → Delete Account) or by contacting us
 - **Data portability** — export your subscription data using the Export feature in the App
-- **Opt-out of analytics** — contact us to opt out of anonymized analytics collection
+- **Opt-out of analytics** — contact us to opt out of analytics collection
 
 To exercise any of these rights, contact us at the email below.
 
